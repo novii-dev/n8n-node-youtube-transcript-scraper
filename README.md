@@ -65,6 +65,7 @@ with the run's status message (enable **Continue On Fail** to keep the workflow 
 
 ## Changelog
 
+- **0.1.1** (2026-12-31): fix the credential test, which called a non-existent Apify endpoint.
 - **0.1.0** (2026-12-02): first release.
 
 ## Links

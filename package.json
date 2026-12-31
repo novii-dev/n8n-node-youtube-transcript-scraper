@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-youtube-transcript-scraper",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Need to grab the words from YouTube videos? YouTube Transcript API is here to help! It's easy to use and gets the job done, plus it gives you some extra info too. Go ahead and try it!",
 	"keywords": [
 		"n8n-community-node-package",
